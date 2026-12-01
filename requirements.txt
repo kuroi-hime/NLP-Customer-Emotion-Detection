@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+seaborn
+wordcloud
+scikit-learn
+tensorflow
+datasets
+streamlit
+pyyaml
+jupyter
+ipykernel
+pytest
