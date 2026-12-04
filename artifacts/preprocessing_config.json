@@ -1,0 +1,13 @@
+{
+    "max_tokens": 10000,
+    "vocabulary_size": 10000,
+    "standardize": null,
+    "split": "whitespace",
+    "output_mode": "int",
+    "ragged": true,
+    "max_length": 41,
+    "padding": "post",
+    "truncating": "post",
+    "padding_value": 0,
+    "oov_index": 1
+}
