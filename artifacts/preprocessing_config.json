@@ -1,0 +1,43 @@
+{
+    "max_tokens": 10000,
+    "vocabulary_size": 10000,
+    "standardize": null,
+    "split": "whitespace",
+    "output_mode": "int",
+    "ragged": true,
+    "max_length": 31,
+    "padding": "post",
+    "truncating": "post",
+    "padding_value": 0,
+    "oov_index": 1,
+    "normalization": {
+        "lowercase": true,
+        "contractions": {
+            "don t": "do not",
+            "doesn t": "does not",
+            "didn t": "did not",
+            "isn t": "is not",
+            "aren t": "are not",
+            "wasn t": "was not",
+            "weren t": "were not",
+            "can t": "can not",
+            "couldn t": "could not",
+            "wouldn t": "would not",
+            "shouldn t": "should not",
+            "won t": "will not",
+            "haven t": "have not",
+            "hasn t": "has not",
+            "hadn t": "had not",
+            "i m": "i'm",
+            "it s": "it's",
+            "that s": "that's",
+            "you re": "you're",
+            "we re": "we're"
+        },
+        "punctuation": "!\"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~",
+        "tokenizer": "nltk.word_tokenize",
+        "pos_tagging": true,
+        "lemmatizer": "WordNetLemmatizer",
+        "stopwords_file": "personalized_stopwords.json"
+    }
+}
